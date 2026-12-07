@@ -1,7 +1,8 @@
 # tiny-checkers
 
-[![make.fun](https://img.shields.io/badge/make.fun-tiny--checkers-blue)](https://make.fun/competitions/tiny-checkers)
-[![referral](https://img.shields.io/badge/ref-7053etrm-green)](https://make.fun/r/7053etrm)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Bounty-Hunter99/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Bounty-Hunter99/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 A 4 KB English draughts (checkers) engine for the make.fun Tiny Checkers
 bounty, by [Bounty-Hunter99](https://github.com/Bounty-Hunter99).
@@ -24,6 +25,16 @@ bounty, by [Bounty-Hunter99](https://github.com/Bounty-Hunter99).
 
 `main.py` is the compressed entry (<= 4096 bytes), produced from a
 readable source kept with the build record.
+
+## Run it
+
+```sh
+python3 -P -s main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=7053etrm&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
 
 ## License
 
